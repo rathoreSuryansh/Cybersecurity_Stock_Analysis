@@ -1,0 +1,1 @@
+The objective of this exercise is to analyse the performance of different cybersecurity companies and identify useful patterns in their stock price behaviour. Based on these observations, a trading hypothesis is proposed and a method for evaluating its effectiveness is discussed.
